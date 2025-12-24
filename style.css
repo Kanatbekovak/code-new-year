@@ -1,0 +1,77 @@
+body {
+   max-width: 800px;
+   margin: 0 auto;
+   padding: 20px;
+   background: linear-gradient(to bottom, #3192d8, #e3f2fd, #fff,#3192d8);
+ }
+h1{
+    color: white;
+    font-family: Arial, sans-serif;
+    align-items: center;
+}
+h2{
+    color: aliceblue;
+}
+.form {
+    color: aqua;
+}
+.plans {
+    color: green;
+}
+.new-year{
+    color: blue;
+}
+.place {
+    color: brown;
+}
+.school{
+    color: pink;
+}
+p {
+  line-height: 1.6;
+  font-size: 16px;
+  color: #333;
+}
+ul, ol {
+   margin-left: 20px;
+} 
+li {
+   margin-bottom: 8px;
+} 
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+/* width: 100%; — таблица занимает всю доступную ширину контейнера. Так она выглядит аккуратнее, без «обрывков».
+border-collapse: collapse; — объединяет границы ячеек в единые линии, чтобы не было двойных рамок */
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+th {
+  background-color: #4caf50;
+  color: white;
+}
+img {
+  display: block;
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+} 
+button {
+  background-color: #ff5722;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #e64a19;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
